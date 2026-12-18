@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Taskly – To-Do App</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Taskly</h1>
+  <p class="sub">Add what you need to do, then tick it off.</p>
+
+  <div class="add">
+    <input type="text" id="new" placeholder="Add a task" maxlength="120" aria-label="New task" autocomplete="off">
+    <button class="btn" id="addBtn">Add task</button>
+  </div>
+
+  <div class="bar">
+    <div class="tabs" id="tabs">
+      <button class="tab" data-f="all" aria-pressed="true">All</button>
+      <button class="tab" data-f="active" aria-pressed="false">Active</button>
+      <button class="tab" data-f="done" aria-pressed="false">Done</button>
+    </div>
+    <span class="count" id="count"></span>
+  </div>
+
+  <ul id="list" aria-live="polite"></ul>
+  <div class="foot"><button class="link" id="clear">Clear completed</button></div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
